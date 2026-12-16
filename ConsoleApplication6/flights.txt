@@ -1,0 +1,10 @@
+PIA|Islamabad|Karachi|1|PK-300|08:00 AM|Monday
+Serene Air|Lahore|Karachi|1|ER-501|10:30 AM|Monday
+AirBlue|Islamabad|Lahore|1|PA-200|02:00 PM|Monday
+PIA|Karachi|Peshawar|1|PK-350|06:00 PM|Tuesday
+AirSial|Multan|Quetta|1|PF-100|09:00 AM|Tuesday
+PIA|Pakistan|Saudi Arabia|2|PK-700|11:00 PM|Monday
+Serene Air|Pakistan|UAE|2|ER-800|01:00 AM|Tuesday
+AirBlue|Pakistan|Turkey|2|PA-900|03:00 AM|Wednesday
+PIA|Pakistan|Qatar|2|PK-750|05:00 PM|Wednesday
+AirSial|Pakistan|Malaysia|2|PF-600|11:30 PM|Thursday
