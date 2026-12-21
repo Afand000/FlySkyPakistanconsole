@@ -1,13 +1,13 @@
 #include <iostream>
 #include <fstream>
 #include <sstream>
-#include <string>
+#include <string>    //to use string cmds
 #include <vector>
 #include <algorithm>
 #include <iomanip>
 #include <stdexcept>
 #include <cctype>
-using namespace std;
+using namespace std; //added namespace std
 
 const int TOTAL_SEATS = 110;   // seats per flight
 const int BUSINESS_LAST = 25;  // seats 1-25 business, 26-110 economy
