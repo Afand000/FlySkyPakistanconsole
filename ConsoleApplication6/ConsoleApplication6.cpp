@@ -13,6 +13,7 @@ const int TOTAL_SEATS = 110;   // seats per flight
 const int BUSINESS_LAST = 25;  // seats 1-25 business, 26-110 economy
 const int CURRENT_YEAR = 2026; // used for passport-expiry validation
 
+
 // =====================================================================
 //  EXCEPTIONS
 // =====================================================================
